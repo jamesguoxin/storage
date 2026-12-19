@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Learn how Private Storage Manager uses rclone on your computer to check your Google account storage and what access it needs.">
+  <title>Private Storage Manager</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Private Storage Manager</a>
+      <nav aria-label="Main">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <header class="intro">
+      <div class="measure">
+        <h1>Private Storage Manager</h1>
+        <p class="lead">Check how much storage is available in your Google account from your own computer.</p>
+      </div>
+    </header>
+    <div class="measure copy">
+      <section>
+        <h2>How it works</h2>
+        <p>Private Storage Manager uses rclone, a command-line tool that runs on your computer. You authorize access through Google in your browser. When you request a storage summary, rclone asks Google Drive for your quota and displays the result in your terminal.</p>
+        <p class="notice">This website provides documentation only. Opening this page does not connect to your Google account.</p>
+      </section>
+      <section>
+        <h2>What access does it need?</h2>
+        <p>The tool requests read-only access to Google Drive metadata (<code>drive.metadata.readonly</code>). This permission lets the tool check your quota and can also reveal file details such as names and sizes. The storage summary does not need to list your files.</p>
+        <p>This permission does not allow the tool to read file contents, upload files, or change or delete anything in your Drive.</p>
+      </section>
+      <section>
+        <h2>Privacy and support</h2>
+        <p>Read the <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms of Service</a>. If you have questions, <a href="https://jamesguoxin.github.io/#contact">contact the maintainer</a>.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
